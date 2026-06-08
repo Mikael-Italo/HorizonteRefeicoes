@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horizonte Cozinha Industrial – Marmitas para Empresas em Luziânia-GO</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <meta name="description" content="Marmitas para empresas em Luziânia-GO e região. Qualidade, economia e zero dor de cabeça operacional.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blue:        #0b2a4a;
+      --blue-mid:    #1a4a7a;
+      --blue-light:  #e8f1fa;
+      --orange:      #f97316;
+      --orange-dark: #d95e08;
+      --orange-light:#fff4ec;
+      --white:       #ffffff;
+      --gray-50:     #f9fafb;
+      --gray-100:    #f3f4f6;
+      --gray-500:    #6b7280;
+      --gray-700:    #374151;
+      --radius-sm:   6px;
+      --radius-md:   12px;
+      --radius-lg:   20px;
+      --shadow-sm:   0 1px 4px rgba(0,0,0,.08);
+      --shadow-md:   0 4px 16px rgba(0,0,0,.10);
+      --shadow-lg:   0 8px 32px rgba(0,0,0,.14);
+    }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--gray-700);
+      line-height: 1.7;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Sora', sans-serif;
+      color: var(--blue);
+      line-height: 1.25;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    img { display: block; max-width: 100%; }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ── NAVBAR ─────────────────────────────── */
+    .navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-100);
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow .3s;
+    }
+
+    .navbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .navbar__logo { height: 52px; }
+
+    .navbar__links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .navbar__links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--gray-700);
+      transition: color .2s;
+    }
+
+    .navbar__links a:hover { color: var(--orange); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: var(--radius-sm);
+      font-family: 'Sora', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background .2s, transform .1s, box-shadow .2s;
+      border: none;
+    }
+
+    .btn:active { transform: scale(.97); }
+
+    .btn-orange {
+      background: var(--orange);
+      color: var(--white);
+    }
+
+    .btn-orange:hover {
+      background: var(--orange-dark);
+      box-shadow: 0 4px 12px rgba(249,115,22,.35);
+    }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--orange);
+    }
+
+    .btn-white:hover { background: var(--orange-light); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,.5);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255,255,255,.1);
+      border-color: var(--white);
+    }
+
+    .btn-lg {
+      padding: 16px 36px;
+      font-size: 16px;
+      border-radius: var(--radius-md);
+    }
+
+    /* ── HERO ───────────────────────────────── */
+    .hero {
+      background: var(--blue);
+      padding: 140px 0 100px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 100% 0%, rgba(249,115,22,.15) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 60% at -10% 100%, rgba(26,74,122,.5) 0%, transparent 70%);
+    }
+
+    .hero__inner {
+      position: relative;
+      max-width: 760px;
+    }
+
+    .hero__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(249,115,22,.18);
+      color: #ffa965;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 24px;
+      border: 1px solid rgba(249,115,22,.3);
+    }
+
+    .hero__badge::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--orange);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%       { opacity: .5; transform: scale(1.4); }
+    }
+
+    .hero h1 {
+      color: var(--white);
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span { color: var(--orange); }
+
+    .hero__sub {
+      color: rgba(255,255,255,.75);
+      font-size: 18px;
+      margin-bottom: 40px;
+      max-width: 580px;
+    }
+
+    .hero__ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    /* ── HERO STATS ─────────────────────────── */
+    .hero__stats {
+      display: flex;
+      gap: 24px;
+      margin-top: 56px;
+      flex-wrap: wrap;
+    }
+
+    .hero__stat {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero__stat-icon {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      border-radius: var(--radius-sm);
+      background: rgba(249,115,22,.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    .hero__stat-text strong {
+      display: block;
+      font-family: 'Sora', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .hero__stat-text span {
+      font-size: 12px;
+      color: rgba(255,255,255,.55);
+    }
+
+    /* ── TRUST BAR ──────────────────────────── */
+    .trust-bar {
+      background: var(--gray-50);
+      border-top: 1px solid var(--gray-100);
+      border-bottom: 1px solid var(--gray-100);
+      padding: 18px 0;
+      text-align: center;
+    }
+
+    .trust-bar p {
+      font-size: 13px;
+      color: var(--gray-500);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      font-weight: 600;
+    }
+
+    /* ── SEÇÕES GERAIS ──────────────────────── */
+    .section { padding: 96px 0; }
+
+    .section-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .section-desc {
+      color: var(--gray-500);
+      max-width: 560px;
+      margin-bottom: 32px;
+    }
+
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 15px;
+      color: var(--gray-700);
+    }
+
+    .check-list li::before {
+      content: '';
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      margin-top: 2px;
+      border-radius: 50%;
+      background: var(--orange-light);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3 8l3.5 3.5L13 4.5' stroke='%23f97316' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 14px;
+    }
+
+    /* ── SOBRE ──────────────────────────────── */
+    .sobre__layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .sobre__highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .sobre__highlight-card {
+      background: var(--gray-50);
+      border: 1px solid var(--gray-100);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      border-left: 3px solid var(--orange);
+    }
+
+    .sobre__highlight-card h4 {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .sobre__highlight-card p {
+      font-size: 13px;
+      color: var(--gray-500);
+      line-height: 1.5;
+    }
+
+    /* ── DIFERENCIAIS ───────────────────────── */
+    .diferenciais { background: var(--blue); padding: 96px 0; }
+
+    .diferenciais .section-title { color: var(--white); }
+    .diferenciais .section-label { color: #ffa965; }
+    .diferenciais .section-desc  { color: rgba(255,255,255,.65); }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+
+    .diff-card {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      transition: background .3s, transform .3s;
+    }
+
+    .diff-card:hover {
+      background: rgba(255,255,255,.1);
+      transform: translateY(-4px);
+    }
+
+    .diff-card__icon {
+      width: 52px;
+      height: 52px;
+      border-radius: var(--radius-sm);
+      background: rgba(249,115,22,.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .diff-card h3 {
+      color: var(--white);
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .diff-card p {
+      color: rgba(255,255,255,.65);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    /* ── GALERIA ────────────────────────────── */
+    .galeria { padding: 96px 0; background: var(--gray-50); }
+
+    .galeria__track {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      padding: 8px 24px 24px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      scrollbar-color: var(--orange) var(--gray-100);
+    }
+
+    .galeria__track::-webkit-scrollbar        { height: 4px; }
+    .galeria__track::-webkit-scrollbar-track  { background: var(--gray-100); border-radius: 4px; }
+    .galeria__track::-webkit-scrollbar-thumb  { background: var(--orange); border-radius: 4px; }
+
+    .galeria__item {
+      flex: 0 0 300px;
+      scroll-snap-align: start;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .galeria__item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      transition: transform .4s;
+    }
+
+    .galeria__item:hover img { transform: scale(1.04); }
+
+    /* ── MARMITAS ───────────────────────────── */
+    .marmitas { background: var(--white); padding: 96px 0; }
+
+    .marmitas__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      margin-top: 56px;
+    }
+
+    .marmita-card {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 2px solid var(--gray-100);
+      transition: border-color .3s, box-shadow .3s, transform .3s;
+      position: relative;
+    }
+
+    .marmita-card:hover {
+      border-color: var(--orange);
+      box-shadow: 0 8px 32px rgba(249,115,22,.15);
+      transform: translateY(-6px);
+    }
+
+    .marmita-card--destaque { border-color: var(--orange); }
+
+    .marmita-card__badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: var(--orange);
+      color: var(--white);
+      font-family: 'Sora', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 50px;
+    }
+
+    /* Cabeçalho colorido do card sem imagem */
+    .marmita-card__header {
+      background: var(--blue);
+      padding: 36px 32px 32px;
+      position: relative;
+    }
+
+    .marmita-card--destaque .marmita-card__header {
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-mid) 100%);
+    }
+
+    .marmita-card__header-num {
+      font-family: 'Sora', sans-serif;
+      font-size: 64px;
+      font-weight: 800;
+      color: rgba(255,255,255,.08);
+      position: absolute;
+      bottom: 8px;
+      right: 20px;
+      line-height: 1;
+      user-select: none;
+    }
+
+    .marmita-card__header-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: #ffa965;
+      margin-bottom: 8px;
+    }
+
+    .marmita-card__header h3 {
+      color: var(--white);
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .marmita-card__header-volume {
+      color: rgba(255,255,255,.6);
+      font-size: 14px;
+    }
+
+    .marmita-card__body {
+      padding: 28px 32px 32px;
+    }
+
+    .marmita-specs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .marmita-spec {
+      background: var(--gray-50);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .marmita-spec__label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .07em;
+      color: var(--gray-500);
+      margin-bottom: 4px;
+    }
+
+    .marmita-spec__value {
+      font-family: 'Sora', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--blue);
+    }
+
+    .marmita-card__desc {
+      font-size: 14px;
+      color: var(--gray-500);
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+
+    /* ── VANTAGENS ──────────────────────────── */
+    .vantagens-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+
+    .vant-card {
+      background: var(--white);
+      border: 1px solid var(--gray-100);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+      transition: box-shadow .3s, transform .3s;
+    }
+
+    .vant-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .vant-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: var(--orange);
+      border-radius: 4px 4px 0 0;
+    }
+
+    .vant-card__num {
+      font-family: 'Sora', sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--orange);
+      opacity: .12;
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      line-height: 1;
+    }
+
+    .vant-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .vant-card p {
+      font-size: 14px;
+      color: var(--gray-500);
+    }
+
+    /* ── MAPA ───────────────────────────────── */
+    .mapa { background: var(--blue-light); padding: 96px 0; }
+
+    .mapa__inner {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .mapa iframe {
+      width: 100%;
+      height: 360px;
+      border: none;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* ── CTA ────────────────────────────────── */
+    .cta-section {
+      background: linear-gradient(135deg, var(--orange) 0%, var(--orange-dark) 100%);
+      padding: 96px 0;
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      color: var(--white);
+      font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .cta-section p {
+      color: rgba(255,255,255,.85);
+      font-size: 18px;
+      margin-bottom: 40px;
+    }
+
+    /* ── CONTATO ────────────────────────────── */
+    .contato { padding: 96px 0; }
+
+    .contato__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .contato-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      margin-bottom: 24px;
+    }
+
+    .contato-item__icon {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      border-radius: var(--radius-sm);
+      background: var(--orange-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+
+    .contato-item h4 {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      color: var(--gray-500);
+      margin-bottom: 4px;
+    }
+
+    .contato-item p,
+    .contato-item a {
+      font-size: 15px;
+      color: var(--gray-700);
+    }
+
+    .contato-item a:hover { color: var(--orange); }
+
+    /* ── FOOTER ─────────────────────────────── */
+    .footer {
+      background: var(--blue);
+      color: rgba(255,255,255,.55);
+      padding: 28px 0;
+    }
+
+    .footer__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer p { font-size: 13px; }
+
+    /* ── WHATSAPP FLOAT ─────────────────────── */
+    .wa-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #25d366;
+      color: var(--white);
+      font-family: 'Sora', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 14px 22px;
+      border-radius: 50px;
+      box-shadow: 0 4px 20px rgba(37,211,102,.45);
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .wa-float:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 28px rgba(37,211,102,.55);
+    }
+
+    /* ── MOBILE MENU ────────────────────────── */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--blue);
+      border-radius: 2px;
+      transition: transform .3s, opacity .3s;
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 72px; left: 0; right: 0;
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-100);
+      padding: 20px 24px;
+      z-index: 99;
+      flex-direction: column;
+      gap: 16px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .mobile-menu.open { display: flex; }
+
+    .mobile-menu a {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--gray-700);
+      padding: 8px 0;
+      border-bottom: 1px solid var(--gray-100);
+    }
+
+    /* ── RESPONSIVE ─────────────────────────── */
+    @media (max-width: 900px) {
+      .hero { padding: 120px 0 72px; }
+
+      .sobre__layout,
+      .mapa__inner,
+      .contato__grid   { grid-template-columns: 1fr; }
+
+      .cards-grid,
+      .vantagens-grid  { grid-template-columns: 1fr; }
+
+      .navbar__links   { display: none; }
+      .navbar .btn     { display: none; }
+      .hamburger       { display: flex; }
+
+      .hero__stats     { gap: 16px; }
+    }
+
+    @media (max-width: 700px) {
+      .marmitas__grid      { grid-template-columns: 1fr; }
+      .sobre__highlights   { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      .footer__inner { flex-direction: column; text-align: center; }
+      .trust-bar p   { font-size: 11px; letter-spacing: .04em; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <img src="img/logo.png" alt="Horizonte Cozinha Industrial" class="navbar__logo">
+      <nav>
+        <ul class="navbar__links">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#marmitas">Marmitas</a></li>
+          <li><a href="#vantagens">Vantagens</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <a href="https://wa.me/556136201072" class="btn btn-orange">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#sobre"        onclick="closeMobile()">Sobre</a>
+    <a href="#diferenciais" onclick="closeMobile()">Diferenciais</a>
+    <a href="#marmitas"     onclick="closeMobile()">Marmitas</a>
+    <a href="#vantagens"    onclick="closeMobile()">Vantagens</a>
+    <a href="#contato"      onclick="closeMobile()">Contato</a>
+    <a href="https://wa.me/556136201072" class="btn btn-orange" style="justify-content:center;">Chamar no WhatsApp</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__inner">
+        <div class="hero__badge">Luziânia-GO e Região</div>
+        <h1>Reduza Custos e <span>Simplifique</span> sua Operação</h1>
+        <p class="hero__sub">Fornecimento completo de marmitas para empresas — do preparo à entrega, sem preocupação.</p>
+        <div class="hero__ctas">
+          <a href="https://wa.me/556136201072" class="btn btn-orange btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Solicitar Orçamento
+          </a>
+          <a href="#sobre" class="btn btn-outline btn-lg">Saiba Mais</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <div class="hero__stat-icon">💰</div>
+            <div class="hero__stat-text">
+              <strong>Redução de Custos</strong>
+              <span>Sem cozinha própria</span>
+            </div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-icon">🎯</div>
+            <div class="hero__stat-text">
+              <strong>Foco no seu Negócio</strong>
+              <span>A alimentação fica com a gente</span>
+            </div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-icon">🚚</div>
+            <div class="hero__stat-text">
+              <strong>Logística Inclusa</strong>
+              <span>Cidade, fazendas e obras</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="container">
+      <p>✔ Almoço e Jantar &nbsp;|&nbsp; ✔ Entrega para empresas e fazendas &nbsp;|&nbsp; ✔ Logística inclusa &nbsp;|&nbsp; ✔ Hotbox Marmibox</p>
+    </div>
+  </div>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="section">
+    <div class="container sobre__layout">
+      <div>
+        <span class="section-label">Quem Somos</span>
+        <h2 class="section-title">Foco em alimentação corporativa</h2>
+        <p class="section-desc">Cuidamos de toda a produção e logística para que sua empresa não precise se preocupar com nada relacionado à alimentação dos colaboradores.</p>
+        <ul class="check-list">
+          <li>Produção diária com qualidade e frescor garantido</li>
+          <li>Controle rigoroso de temperatura das marmitas</li>
+          <li>Transporte em hotbox marmibox especializado</li>
+          <li>Almoço e Jantar disponíveis</li>
+          <li>Atendimento em Luziânia-GO, fazendas e região</li>
+        </ul>
+        <a href="https://wa.me/556136201072" class="btn btn-orange">Falar com um Consultor</a>
+      </div>
+      <div>
+        <div class="sobre__highlights">
+          <div class="sobre__highlight-card">
+            <h4>Produção própria</h4>
+            <p>Cozinha industrial completa, com equipe dedicada e controle de qualidade diário.</p>
+          </div>
+          <div class="sobre__highlight-card">
+            <h4>Controle térmico</h4>
+            <p>Hotbox marmibox garante a temperatura da saída até a entrega no seu ponto.</p>
+          </div>
+          <div class="sobre__highlight-card">
+            <h4>Almoço e Jantar</h4>
+            <p>Atendemos turnos variados, com flexibilidade de horários para sua operação.</p>
+          </div>
+          <div class="sobre__highlight-card">
+            <h4>Logística inclusa</h4>
+            <p>Entrega já inclusa no serviço — cidade, fazendas e obras da região.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section id="diferenciais" class="diferenciais">
+    <div class="container">
+      <span class="section-label">Diferenciais</span>
+      <h2 class="section-title">Por que a Horizonte é diferente?</h2>
+      <p class="section-desc">Oferecemos um serviço completo e confiável, pensado para empresas que valorizam eficiência e qualidade.</p>
+      <div class="cards-grid">
+        <div class="diff-card">
+          <div class="diff-card__icon">🌡️</div>
+          <h3>Controle de Temperatura</h3>
+          <p>Garantia de segurança alimentar em cada etapa — do preparo até a entrega nas suas instalações.</p>
+        </div>
+        <div class="diff-card">
+          <div class="diff-card__icon">👨‍🍳</div>
+          <h3>Produção Completa</h3>
+          <p>Nossa equipe cuida de tudo: compras, preparo, embalagem e controle de qualidade. Você não se envolve.</p>
+        </div>
+        <div class="diff-card">
+          <div class="diff-card__icon">🚚</div>
+          <h3>Logística Inclusa</h3>
+          <p>Entrega eficiente já inclusa no serviço, seja na cidade, em fazendas ou em obras da região.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="prova" class="galeria">
+    <div class="container" style="text-align:center; margin-bottom:40px;">
+      <span class="section-label">Galeria</span>
+      <h2 class="section-title">Nossa Operação Real</h2>
+      <p class="section-desc" style="margin:0 auto;">Transparência do preparo à entrega — veja como trabalhamos.</p>
+    </div>
+    <div class="galeria__track">
+      <div class="galeria__item"><img src="img/foto1.jpeg" alt="Operação Horizonte 1"></div>
+      <div class="galeria__item"><img src="img/foto2.jpeg" alt="Operação Horizonte 2"></div>
+      <div class="galeria__item"><img src="img/foto3.jpeg" alt="Operação Horizonte 3"></div>
+      <div class="galeria__item"><img src="img/foto4.jpeg" alt="Operação Horizonte 4"></div>
+      <div class="galeria__item"><img src="img/foto6.jpeg" alt="Operação Horizonte 6"></div>
+    </div>
+  </section>
+
+  <!-- MARMITAS -->
+  <section id="marmitas" class="marmitas">
+    <div class="container" style="text-align:center;">
+      <span class="section-label">Nossas Marmitas</span>
+      <h2 class="section-title">Escolha o tamanho ideal para sua equipe</h2>
+      <p class="section-desc" style="margin:0 auto;">Embalagens de isopor com tampa, que mantêm a temperatura da refeição do preparo até o prato do seu colaborador.</p>
+    </div>
+    <div class="container">
+      <div class="marmitas__grid">
+
+        <!-- N8 -->
+        <div class="marmita-card">
+          <div class="marmita-card__header">
+            <div class="marmita-card__header-num">N8</div>
+            <div class="marmita-card__header-tag">Marmita N8</div>
+            <h3>Porção Individual</h3>
+            <p class="marmita-card__header-volume">750 ml · Isopor com Tampa</p>
+          </div>
+          <div class="marmita-card__body">
+            <div class="marmita-specs">
+              <div class="marmita-spec">
+                <div class="marmita-spec__label">Volume</div>
+                <div class="marmita-spec__value">750 ml</div>
+              </div>
+              <div class="marmita-spec">
+                <div class="marmita-spec__label">Dimensões</div>
+                <div class="marmita-spec__value">187 × 61 mm</div>
+              </div>
+              <div class="marmita-spec">
+                <div class="marmita-spec__label">Perfil ideal</div>
+                <div class="marmita-spec__value">Escritório / Leve</div>
+              </div>
+              <div class="marmita-spec">
+                <div class="marmita-spec__label">Refeição</div>
+                <div class="marmita-spec__value">Almoço ou Jantar</div>
+              </div>
+            </div>
+            <p class="marmita-card__desc">Ideal para colaboradores em ambiente de escritório ou atividade leve. Comporta arroz, feijão, proteína e acompanhamento com conforto.</p>
+            <a href="https://wa.me/556136201072?text=Olá!%20Tenho%20interesse%20na%20Marmita%20N8%20(750ml).%20Podem%20me%20enviar%20um%20orçamento?" class="btn btn-orange" style="width:100%; justify-content:center;">
+              Pedir Orçamento — N8
+            </a>
+          </div>
+        </div>
+
+        <!-- N9 -->
+        <div class="marmita-card marmita-card--destaque">
+          <div class="marmita-card__badge">Mais Pedida</div>
+          <div class="marmita-card__header">
+            <div class="marmita-card__header-num">N9</div>
+            <div class="marmita-card__header-tag">Marmita N9</div>
+            <h3>Porção Reforçada</h3>
+            <p class="marmita-card__header-volume">1.100 ml · Isopor com Tampa</p>
+          </div>
+          <div class="marmita-card__body">
+            <div class="marmita-specs">
+              <div class="marmita-spec">
+                <div class="marmita-spec__label">Volume</div>
+                <div class="marmita-spec__value">1.100 ml</div>
+              </div>
+              <div class="marmita-spec">
+                <div class="marmita-spec__label">Dimensões</div>
+                <div class="marmita-spec__value">187 × 79 mm</div>
+              </div>
+              <div class="marmita-spec">
+                <div class="marmita-spec__label">Perfil ideal</div>
+                <div class="marmita-spec__value">Campo / Obra / Fazenda</div>
+              </div>
+              <div class="marmita-spec">
+                <div class="marmita-spec__label">Refeição</div>
+                <div class="marmita-spec__value">Almoço ou Jantar</div>
+              </div>
+            </div>
+            <p class="marmita-card__desc">A escolha certa para trabalhadores rurais, de obras e fazendas. Volume generoso que garante energia para atividades de alta demanda física.</p>
+            <a href="https://wa.me/556136201072?text=Olá!%20Tenho%20interesse%20na%20Marmita%20N9%20(1100ml).%20Podem%20me%20enviar%20um%20orçamento?" class="btn btn-orange" style="width:100%; justify-content:center;">
+              Pedir Orçamento — N9
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center; margin-top:32px; padding:20px 24px; background:var(--blue-light); border-radius:var(--radius-md);">
+        <p style="font-size:14px; color:var(--blue); font-weight:600;">
+          🌡️ Todas as marmitas são entregues em hotbox marmibox, garantindo a temperatura ideal da cozinha até a mesa do seu colaborador.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VANTAGENS -->
+  <section id="vantagens" class="section" style="background:var(--gray-50);">
+    <div class="container" style="text-align:center;">
+      <span class="section-label">Vantagens</span>
+      <h2 class="section-title">Por que contratar a Horizonte?</h2>
+      <p class="section-desc" style="margin:0 auto;">Terceirizar a alimentação é uma decisão estratégica.</p>
+    </div>
+    <div class="container">
+      <div class="vantagens-grid">
+        <div class="vant-card">
+          <div class="vant-card__num">01</div>
+          <h3>Redução de Custos</h3>
+          <p>Mais econômico do que manter cozinha própria com equipe, equipamentos e insumos.</p>
+        </div>
+        <div class="vant-card">
+          <div class="vant-card__num">02</div>
+          <h3>Zero Responsabilidade Sanitária</h3>
+          <p>Sem preocupações com fiscalização, normas da Anvisa ou gestão de equipe de cozinha.</p>
+        </div>
+        <div class="vant-card">
+          <div class="vant-card__num">03</div>
+          <h3>Foco no seu Negócio</h3>
+          <p>Sua empresa dedica energia ao que realmente gera resultado. A alimentação fica com a gente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAPA -->
+  <section class="mapa">
+    <div class="container mapa__inner">
+      <div>
+        <span class="section-label">Área de Atendimento</span>
+        <h2 class="section-title">Atendemos Luziânia-GO e toda a região</h2>
+        <p style="color:var(--gray-500); margin-bottom:24px;">Seja sua empresa na cidade ou em uma fazenda, nossa logística garante a entrega no horário certo.</p>
+        <ul class="check-list">
+          <li>Luziânia e entorno</li>
+          <li>Fazendas e propriedades rurais</li>
+          <li>Obras e canteiros da região</li>
+        </ul>
+        <a href="https://wa.me/556136201072" class="btn btn-orange" style="margin-top:24px;">Verificar atendimento na minha região</a>
+      </div>
+      <iframe
+        title="Mapa de Luziânia-GO"
+        src="https://www.google.com/maps?q=Luziânia+GO&output=embed"
+        allowfullscreen loading="lazy">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Pronto para simplificar a alimentação da sua equipe?</h2>
+      <p>Fale agora com um consultor e receba um orçamento personalizado</p>
+      <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+        <a href="https://wa.me/556136201072" class="btn btn-white btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#f97316"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="contato">
+    <div class="container contato__grid">
+      <div>
+        <span class="section-label">Contato</span>
+        <h2 class="section-title">Fale com a gente</h2>
+        <p style="color:var(--gray-500); margin-bottom:40px;">Estamos prontos para entender a necessidade da sua empresa e montar a proposta ideal.</p>
+        <div class="contato-item">
+          <div class="contato-item__icon">📱</div>
+          <div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/556136201072">(61) 3620-1072</a>
+          </div>
+        </div>
+        <div class="contato-item">
+          <div class="contato-item__icon">✉️</div>
+          <div>
+            <h4>E-mail</h4>
+            <a href="mailto:horizontecozinhaindustrial@gmail.com">horizontecozinhaindustrial@gmail.com</a>
+          </div>
+        </div>
+        <div class="contato-item">
+          <div class="contato-item__icon">📍</div>
+          <div>
+            <h4>Atendimento</h4>
+            <p>Luziânia-GO e região</p>
+          </div>
+        </div>
+      </div>
+      <div style="background:var(--gray-50); border-radius:var(--radius-lg); padding:40px; border:1px solid var(--gray-100);">
+        <h3 style="font-size:18px; margin-bottom:8px;">Por que entrar em contato?</h3>
+        <p style="color:var(--gray-500); font-size:14px; margin-bottom:24px;">Fazemos uma análise gratuita da necessidade da sua empresa e enviamos uma proposta sob medida.</p>
+        <ul class="check-list">
+          <li>Orçamento sem compromisso</li>
+          <li>Proposta personalizada para o seu volume</li>
+          <li>Resposta rápida via WhatsApp</li>
+          <li>Atendimento para empresas de todos os portes</li>
+        </ul>
+        <a href="https://wa.me/556136201072" class="btn btn-orange" style="margin-top:24px; width:100%; justify-content:center;">Solicitar Orçamento Gratuito</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Horizonte Cozinha Industrial — Luziânia-GO</p>
+      <p>CNPJ: 29.117.001/0001-00</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/556136201072" class="wa-float" aria-label="Falar no WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Falar no WhatsApp
+  </a>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+    });
+
+    function closeMobile() {
+      mobileMenu.classList.remove('open');
+    }
+
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('navbar');
+      navbar.style.boxShadow = window.scrollY > 20
+        ? '0 4px 20px rgba(0,0,0,.12)'
+        : '';
+    });
+  </script>
+
+</body>
+</html>

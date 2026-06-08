@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alimentação corporativa de qualidade em Luziânia-GO e região. Marmitas para empresas, fazendas e equipes. Frota própria, controle de temperatura. Contrate via WhatsApp.">
+  <meta name="keywords" content="marmitas corporativas Luziânia, alimentação empresas Luziânia GO, marmitas fazendas, almoço corporativo Luziânia, jantar corporativo">
+  <title>MarmiBox — Alimentação Corporativa | Luziânia-GO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green-deep:  #122B1C;
+      --green-dark:  #1A3A2A;
+      --green:       #2D5A3D;
+      --green-mid:   #3D6B50;
+      --green-light: #4D8063;
+      --gold:        #C8962A;
+      --gold-light:  #E8B84B;
+      --gold-pale:   #F5D98A;
+      --cream:       #FBF7F0;
+      --cream-dark:  #EDE3D1;
+      --white:       #FEFEFE;
+      --text-dark:   #1C1510;
+      --text-mid:    #4A3F36;
+      --text-light:  #7A6B5E;
+      --whatsapp:    #25D366;
+      --whatsapp-dk: #128C7E;
+      --radius:      12px;
+      --radius-lg:   24px;
+      --shadow:      0 4px 24px rgba(26,58,42,.12);
+      --shadow-lg:   0 12px 48px rgba(26,58,42,.18);
+      --t:           all .3s cubic-bezier(.4,0,.2,1);
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text-dark);overflow-x:hidden;line-height:1.6}
+
+    /* ───────── HEADER ───────── */
+    header{position:fixed;top:0;left:0;right:0;z-index:1000;transition:var(--t);padding:22px 0}
+    header.scrolled{background:rgba(18,43,28,.97);backdrop-filter:blur(14px);padding:14px 0;box-shadow:0 4px 32px rgba(0,0,0,.22)}
+    .nav-inner{max-width:1200px;margin:0 auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-family:'Fraunces',serif;font-size:1.55rem;font-weight:900;color:#fff;text-decoration:none;letter-spacing:-.5px;display:flex;align-items:center;gap:10px}
+    .logo-box{width:38px;height:38px;background:var(--gold);border-radius:9px;display:grid;place-items:center;font-size:1.1rem;flex-shrink:0}
+    .logo em{color:var(--gold-light);font-style:normal}
+    .nav-links{display:flex;align-items:center;gap:28px;list-style:none}
+    .nav-links a{color:rgba(255,255,255,.82);text-decoration:none;font-size:.9rem;font-weight:500;transition:var(--t);letter-spacing:.2px}
+    .nav-links a:hover{color:var(--gold-light)}
+    .btn-nav-wa{background:var(--whatsapp)!important;color:#fff!important;padding:10px 20px;border-radius:100px;font-weight:600!important;font-size:.85rem!important;display:flex;align-items:center;gap:8px;box-shadow:0 4px 16px rgba(37,211,102,.35);transition:var(--t)!important}
+    .btn-nav-wa:hover{background:#1fbb58!important;transform:translateY(-1px)!important;box-shadow:0 6px 22px rgba(37,211,102,.45)!important}
+    .hamburger{display:none;background:none;border:none;cursor:pointer;color:#fff;font-size:1.6rem;line-height:1}
+
+    /* mobile overlay */
+    .mob-menu{display:none;position:fixed;inset:0;background:var(--green-dark);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:32px}
+    .mob-menu.open{display:flex}
+    .mob-menu a{color:#fff;text-decoration:none;font-family:'Fraunces',serif;font-size:2rem;font-weight:700;transition:var(--t)}
+    .mob-menu a:hover{color:var(--gold-light)}
+    .mob-close{position:absolute;top:24px;right:28px;background:none;border:none;color:#fff;font-size:1.9rem;cursor:pointer;line-height:1}
+
+    /* ───────── HERO ───────── */
+    #hero{min-height:100vh;background:linear-gradient(140deg,var(--green-deep) 0%,var(--green-dark) 45%,var(--green-mid) 100%);position:relative;display:flex;align-items:center;overflow:hidden}
+    .hero-noise{position:absolute;inset:0;background-image:radial-gradient(circle at 18% 85%,rgba(200,150,42,.18) 0%,transparent 48%),radial-gradient(circle at 82% 14%,rgba(200,150,42,.12) 0%,transparent 40%),url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.025'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/svg%3E")}
+    .hero-deco{position:absolute;right:-120px;top:50%;transform:translateY(-50%);width:520px;height:520px;border-radius:50%;border:1.5px solid rgba(255,255,255,.05);box-shadow:0 0 0 80px rgba(200,150,42,.04),0 0 0 160px rgba(200,150,42,.02)}
+    .hero-inner{max-width:1200px;margin:0 auto;padding:130px 28px 80px;position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+    .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(200,150,42,.18);border:1px solid rgba(200,150,42,.4);color:var(--gold-pale);padding:6px 18px;border-radius:100px;font-size:.75rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:24px}
+    .hero-title{font-family:'Fraunces',serif;font-size:clamp(2.4rem,4.5vw,3.8rem);font-weight:900;color:#fff;line-height:1.1;letter-spacing:-1.5px;margin-bottom:22px}
+    .hero-title strong{color:var(--gold-light);font-weight:900}
+    .hero-sub{font-size:1.1rem;color:rgba(255,255,255,.78);line-height:1.75;margin-bottom:40px;font-weight:300;max-width:520px}
+    .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+    .btn-primary{background:var(--whatsapp);color:#fff;padding:16px 32px;border-radius:100px;text-decoration:none;font-weight:700;font-size:1rem;display:inline-flex;align-items:center;gap:10px;transition:var(--t);box-shadow:0 8px 32px rgba(37,211,102,.4)}
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(37,211,102,.52)}
+    .btn-outline{background:transparent;color:#fff;padding:15px 32px;border-radius:100px;text-decoration:none;font-weight:500;font-size:1rem;border:1.5px solid rgba(255,255,255,.38);transition:var(--t)}
+    .btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.09)}
+
+    /* hero card */
+    .hero-card{background:#fff;border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow-lg);position:relative}
+    .card-top-label{font-size:.7rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--text-light);margin-bottom:6px}
+    .card-top-val{font-family:'Fraunces',serif;font-size:2.8rem;font-weight:700;color:var(--green-dark);line-height:1}
+    .card-top-sub{font-size:.85rem;color:var(--text-light);margin-top:4px;margin-bottom:20px}
+    .card-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .card-stat{background:var(--cream);border-radius:var(--radius);padding:18px 14px;text-align:center;border:1px solid rgba(26,58,42,.06)}
+    .card-stat-ico{font-size:1.5rem;margin-bottom:6px}
+    .card-stat-lbl{font-size:.75rem;color:var(--text-mid);font-weight:500}
+    .card-float{position:absolute;bottom:-18px;right:-18px;background:linear-gradient(135deg,var(--gold),#b8840a);color:#fff;border-radius:var(--radius);padding:14px 18px;box-shadow:0 8px 24px rgba(200,150,42,.4);font-size:.85rem;font-weight:600;text-align:center;line-height:1.3}
+    .card-float strong{display:block;font-family:'Fraunces',serif;font-size:1.5rem}
+
+    /* ───────── TRUST BAR ───────── */
+    .trust-bar{background:var(--green-deep);padding:18px 0;border-top:1px solid rgba(255,255,255,.04)}
+    .trust-inner{max-width:1200px;margin:0 auto;padding:0 28px;display:flex;justify-content:center;align-items:center;gap:40px;flex-wrap:wrap}
+    .trust-item{display:flex;align-items:center;gap:9px;color:rgba(255,255,255,.82);font-size:.85rem;font-weight:500;white-space:nowrap}
+    .trust-icon{color:var(--gold-light);font-size:1.15rem}
+
+    /* ───────── SECTIONS BASE ───────── */
+    section{padding:96px 0}
+    .container{max-width:1200px;margin:0 auto;padding:0 28px}
+    .s-label{font-size:.72rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+    .s-title{font-family:'Fraunces',serif;font-size:clamp(1.9rem,3.8vw,2.9rem);font-weight:700;color:var(--green-dark);line-height:1.15;letter-spacing:-1px;margin-bottom:14px}
+    .s-sub{font-size:1.05rem;color:var(--text-mid);line-height:1.75;max-width:580px;font-weight:300}
+    .s-head{margin-bottom:60px}
+    .s-head.center{text-align:center}
+    .s-head.center .s-sub{margin:0 auto}
+
+    /* ───────── DIFERENCIAIS ───────── */
+    #diferenciais{background:var(--white)}
+    .dif-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .dif-card{background:var(--cream);border-radius:var(--radius-lg);padding:32px 26px;border:1px solid rgba(26,58,42,.06);transition:var(--t);position:relative;overflow:hidden}
+    .dif-card::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--green),var(--gold));opacity:0;transition:var(--t)}
+    .dif-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(26,58,42,.12)}
+    .dif-card:hover::after{opacity:1}
+    .dif-ico{width:54px;height:54px;background:var(--green-dark);border-radius:var(--radius);display:grid;place-items:center;font-size:1.4rem;margin-bottom:20px}
+    .dif-title{font-family:'Fraunces',serif;font-size:1.15rem;font-weight:700;color:var(--green-dark);margin-bottom:9px}
+    .dif-desc{font-size:.88rem;color:var(--text-mid);line-height:1.7}
+
+    /* ───────── PARA QUEM ───────── */
+    #para-quem{background:var(--cream)}
+    .pq-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    .pq-card{border-radius:var(--radius-lg);padding:48px 40px;position:relative;overflow:hidden;color:#fff}
+    .pq-card.green-card{background:linear-gradient(140deg,var(--green-dark) 0%,var(--green-mid) 100%)}
+    .pq-card.gold-card{background:linear-gradient(140deg,#B87D15 0%,var(--gold) 100%)}
+    .pq-glow{position:absolute;inset:0;background:radial-gradient(circle at 90% 10%,rgba(255,255,255,.1) 0%,transparent 60%)}
+    .pq-content{position:relative;z-index:1}
+    .pq-ico{font-size:2.4rem;margin-bottom:22px}
+    .pq-title{font-family:'Fraunces',serif;font-size:1.75rem;font-weight:700;margin-bottom:14px;line-height:1.2}
+    .pq-desc{font-size:.93rem;line-height:1.75;opacity:.9;margin-bottom:26px}
+    .pq-list{list-style:none;display:flex;flex-direction:column;gap:9px}
+    .pq-list li{display:flex;align-items:flex-start;gap:10px;font-size:.87rem;opacity:.9;line-height:1.5}
+    .pq-list li::before{content:'✓';background:rgba(255,255,255,.2);border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:.72rem;font-weight:700;flex-shrink:0;margin-top:1px}
+
+    /* ───────── COMO FUNCIONA ───────── */
+    #como-funciona{background:var(--white)}
+    .steps-wrap{position:relative}
+    .steps-line{position:absolute;top:42px;left:calc(12.5% + 28px);right:calc(12.5% + 28px);height:2px;background:linear-gradient(90deg,var(--green-light),var(--gold));z-index:0}
+    .steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative;z-index:1}
+    .step{text-align:center;padding:0 8px}
+    .step-num{width:84px;height:84px;background:var(--green-dark);border-radius:50%;display:grid;place-items:center;margin:0 auto 24px;font-family:'Fraunces',serif;font-size:1.9rem;font-weight:700;color:#fff;border:4px solid var(--cream);box-shadow:0 0 0 4px var(--green);position:relative;transition:var(--t)}
+    .step-num:hover{transform:scale(1.06)}
+    .step-badge{position:absolute;bottom:-6px;right:-6px;background:var(--gold);border-radius:50%;width:28px;height:28px;display:grid;place-items:center;font-size:.9rem}
+    .step-title{font-family:'Fraunces',serif;font-size:1.08rem;font-weight:700;color:var(--green-dark);margin-bottom:9px}
+    .step-desc{font-size:.86rem;color:var(--text-mid);line-height:1.65}
+
+    /* ───────── SERVIÇOS ───────── */
+    #servicos{background:var(--green-dark);position:relative;overflow:hidden}
+    #servicos::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.025'%3E%3Crect width='40' height='40'/%3E%3Crect x='40' y='40' width='40' height='40'/%3E%3C/g%3E%3C/svg%3E")}
+    #servicos .s-title,#servicos .s-label{color:#fff}
+    #servicos .s-label{color:var(--gold-light)}
+    #servicos .s-sub{color:rgba(255,255,255,.72)}
+    .srv-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+    .srv-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:var(--radius-lg);padding:36px 30px;color:#fff;transition:var(--t);position:relative;overflow:hidden}
+    .srv-card:hover{background:rgba(255,255,255,.08);border-color:rgba(200,150,42,.4);transform:translateY(-4px)}
+    .srv-ico{font-size:2.4rem;margin-bottom:18px}
+    .srv-title{font-family:'Fraunces',serif;font-size:1.35rem;font-weight:700;margin-bottom:10px}
+    .srv-desc{font-size:.88rem;line-height:1.73;opacity:.8}
+    .srv-tag{display:inline-flex;margin-top:18px;background:rgba(200,150,42,.2);border:1px solid rgba(200,150,42,.4);color:var(--gold-light);padding:4px 13px;border-radius:100px;font-size:.72rem;font-weight:700;letter-spacing:.5px}
+
+    /* ───────── CTA ───────── */
+    #cta{background:linear-gradient(135deg,var(--cream) 0%,var(--cream-dark) 100%);text-align:center}
+    .cta-inner{max-width:660px;margin:0 auto}
+    .cta-wa-ico{width:80px;height:80px;background:var(--whatsapp);border-radius:50%;display:grid;place-items:center;margin:0 auto 28px;box-shadow:0 8px 32px rgba(37,211,102,.4);animation:pls 2.5s ease-in-out infinite}
+    @keyframes pls{0%,100%{box-shadow:0 8px 32px rgba(37,211,102,.4)}50%{box-shadow:0 8px 48px rgba(37,211,102,.62),0 0 0 14px rgba(37,211,102,.1)}}
+    .cta-ico-svg{width:36px;height:36px;fill:#fff}
+    .cta-checks{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin:28px 0 36px}
+    .cta-check{display:flex;align-items:center;gap:7px;font-size:.9rem;color:var(--text-mid)}
+    .cta-check span{color:var(--green)}
+    .btn-wa-big{display:inline-flex;align-items:center;gap:13px;background:var(--whatsapp);color:#fff;padding:20px 48px;border-radius:100px;text-decoration:none;font-size:1.1rem;font-weight:700;transition:var(--t);box-shadow:0 8px 32px rgba(37,211,102,.4)}
+    .btn-wa-big:hover{transform:translateY(-4px);box-shadow:0 16px 48px rgba(37,211,102,.52)}
+    .btn-wa-big svg{width:24px;height:24px;fill:#fff;flex-shrink:0}
+
+    /* ───────── FOOTER ───────── */
+    footer{background:#0D1F14;color:rgba(255,255,255,.6);padding:56px 0 32px}
+    .ft-inner{max-width:1200px;margin:0 auto;padding:0 28px}
+    .ft-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:48px;margin-bottom:48px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.07)}
+    .ft-logo{margin-bottom:16px;display:inline-flex}
+    .ft-desc{font-size:.85rem;line-height:1.75;color:rgba(255,255,255,.45)}
+    .ft-heading{font-family:'Fraunces',serif;font-size:1rem;font-weight:700;color:#fff;margin-bottom:16px}
+    .ft-links{list-style:none;display:flex;flex-direction:column;gap:10px}
+    .ft-links a{color:rgba(255,255,255,.45);text-decoration:none;font-size:.85rem;transition:var(--t)}
+    .ft-links a:hover{color:var(--gold-light)}
+    .ft-contact-row{display:flex;align-items:flex-start;gap:10px;font-size:.85rem;color:rgba(255,255,255,.45);margin-bottom:12px}
+    .ft-ci{color:var(--gold-light);flex-shrink:0;margin-top:2px}
+    .ft-bottom{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:rgba(255,255,255,.28);flex-wrap:wrap;gap:10px}
+
+    /* ───────── FLOAT WHATSAPP ───────── */
+    .float-wa{position:fixed;bottom:28px;right:28px;z-index:9999;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+    .float-tip{background:#fff;color:var(--text-dark);padding:10px 16px;border-radius:var(--radius);font-size:.85rem;font-weight:500;box-shadow:var(--shadow);white-space:nowrap;border:1px solid rgba(0,0,0,.06);animation:slideIn .4s ease}
+    @keyframes slideIn{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:translateX(0)}}
+    .float-btn{width:60px;height:60px;background:var(--whatsapp);border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#fff;box-shadow:0 8px 32px rgba(37,211,102,.42);animation:floatPls 3s ease-in-out infinite;transition:transform .2s}
+    @keyframes floatPls{0%,100%{box-shadow:0 8px 32px rgba(37,211,102,.42)}50%{box-shadow:0 8px 44px rgba(37,211,102,.6)}}
+    .float-btn:hover{animation:none;transform:scale(1.1)}
+    .float-btn svg{width:30px;height:30px;fill:#fff}
+
+    /* ───────── REVEAL ───────── */
+    .rev{opacity:0;transform:translateY(28px);transition:opacity .65s ease,transform .65s ease}
+    .rev.vis{opacity:1;transform:translateY(0)}
+    .rd1{transition-delay:.1s}.rd2{transition-delay:.2s}.rd3{transition-delay:.3s}.rd4{transition-delay:.4s}
+
+    /* ───────── RESPONSIVE ───────── */
+    @media(max-width:960px){
+      .hero-inner{grid-template-columns:1fr;text-align:center}
+      .hero-sub{max-width:100%}
+      .hero-ctas{justify-content:center}
+      .hero-visual{max-width:420px;margin:0 auto}
+      .dif-grid{grid-template-columns:1fr 1fr}
+      .pq-grid{grid-template-columns:1fr}
+      .steps-line{display:none}
+      .steps-grid{grid-template-columns:1fr 1fr}
+      .srv-grid{grid-template-columns:1fr}
+      .ft-grid{grid-template-columns:1fr 1fr}
+      .nav-links{display:none}
+      .hamburger{display:block}
+    }
+    @media(max-width:640px){
+      section{padding:64px 0}
+      .dif-grid{grid-template-columns:1fr}
+      .steps-grid{grid-template-columns:1fr}
+      .ft-grid{grid-template-columns:1fr}
+      .float-wa{bottom:18px;right:18px}
+      .card-float{bottom:-14px;right:0}
+      .trust-inner{gap:20px}
+      .cta-checks{gap:16px}
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header id="header">
+  <div class="nav-inner">
+    <a href="#hero" class="logo">
+      <div class="logo-box">🍱</div>
+      Marmi<em>Box</em>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#diferenciais">Diferenciais</a></li>
+      <li><a href="#para-quem">Para Quem</a></li>
+      <li><a href="#como-funciona">Como Funciona</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li>
+        <a href="https://wa.me/556136201072?text=Olá!%20Vi%20o%20site%20e%20gostaria%20de%20uma%20proposta%20de%20alimentação%20corporativa."
+           class="btn-nav-wa" target="_blank" rel="noopener">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu">&#9776;</button>
+  </div>
+</header>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<nav class="mob-menu" id="mobMenu" aria-label="Menu mobile">
+  <button class="mob-close" id="mobClose" aria-label="Fechar menu">&#10005;</button>
+  <a href="#diferenciais" onclick="closeMob()">Diferenciais</a>
+  <a href="#para-quem"    onclick="closeMob()">Para Quem</a>
+  <a href="#como-funciona" onclick="closeMob()">Como Funciona</a>
+  <a href="#servicos"     onclick="closeMob()">Serviços</a>
+  <a href="https://wa.me/556136201072?text=Olá!%20Vi%20o%20site%20e%20gostaria%20de%20uma%20proposta%20de%20alimentação%20corporativa."
+     target="_blank" rel="noopener" style="color:var(--whatsapp)" onclick="closeMob()">💬 WhatsApp</a>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-noise"></div>
+  <div class="hero-deco"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">📍 Luziânia-GO e Região</div>
+      <h1 class="hero-title">
+        Alimentação Corporativa que <strong>Reduz Custos</strong> e Garante Qualidade
+      </h1>
+      <p class="hero-sub">
+        Marmitas produzidas com qualidade, entregues na hora certa, direto na sua empresa ou fazenda. Do preparo à entrega — cuidamos de tudo.
+      </p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/556136201072?text=Olá!%20Vi%20o%20site%20da%20MarmiBox%20e%20gostaria%20de%20uma%20proposta%20de%20alimentação%20corporativa%20para%20minha%20empresa."
+           class="btn-primary" target="_blank" rel="noopener">
+          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Solicitar Proposta
+        </a>
+        <a href="#diferenciais" class="btn-outline">Ver Diferenciais ↓</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="card-top-label">Nosso compromisso</div>
+        <div class="card-top-val">100%</div>
+        <div class="card-top-sub">Controle de qualidade e temperatura</div>
+        <div class="card-grid">
+          <div class="card-stat"><div class="card-stat-ico">🍽️</div><div class="card-stat-lbl">Almoço &amp; Jantar</div></div>
+          <div class="card-stat"><div class="card-stat-ico">🚚</div><div class="card-stat-lbl">Frota Própria</div></div>
+          <div class="card-stat"><div class="card-stat-ico">🌾</div><div class="card-stat-lbl">Cidade &amp; Fazendas</div></div>
+          <div class="card-stat"><div class="card-stat-ico">📋</div><div class="card-stat-lbl">Contratos Flexíveis</div></div>
+        </div>
+        <div class="card-float"><strong>🏆</strong>Referência em<br>Luziânia-GO</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TRUST BAR ═══ -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item"><span class="trust-icon">✅</span> MarmiBox Higienizadas</div>
+    <div class="trust-item"><span class="trust-icon">🌡️</span> Controle de Temperatura</div>
+    <div class="trust-item"><span class="trust-icon">🚗</span> Frota Própria</div>
+    <div class="trust-item"><span class="trust-icon">👨‍🍳</span> Produção Própria</div>
+    <div class="trust-item"><span class="trust-icon">📍</span> Entrega em Fazendas</div>
+    <div class="trust-item"><span class="trust-icon">📋</span> Contratos Personalizados</div>
+  </div>
+</div>
+
+<!-- ═══ DIFERENCIAIS ═══ -->
+<section id="diferenciais">
+  <div class="container">
+    <div class="s-head rev">
+      <div class="s-label">Por que nos escolher</div>
+      <h2 class="s-title">Diferenciais que fazem<br>a diferença no seu negócio</h2>
+      <p class="s-sub">Enquanto outros entregam comida, entregamos tranquilidade. Você foca no seu negócio — a alimentação da sua equipe é com a gente.</p>
+    </div>
+    <div class="dif-grid">
+      <div class="dif-card rev rd1">
+        <div class="dif-ico">🍱</div>
+        <div class="dif-title">MarmiBox Higienizadas</div>
+        <div class="dif-desc">Embalagens sanitizadas com controle rigoroso de temperatura, garantindo segurança alimentar em cada refeição entregue, do preparo até o prato.</div>
+      </div>
+      <div class="dif-card rev rd2">
+        <div class="dif-ico">🚗</div>
+        <div class="dif-title">Frota Própria</div>
+        <div class="dif-desc">Não dependemos de terceiros. Nossa frota garante pontualidade e controle total na entrega, seja na cidade ou em fazendas da região.</div>
+      </div>
+      <div class="dif-card rev rd3">
+        <div class="dif-ico">👨‍🍳</div>
+        <div class="dif-title">Produção Própria</div>
+        <div class="dif-desc">Do preparo à entrega, controlamos cada etapa. Cardápios elaborados com qualidade e padrão para alimentação corporativa de alto nível.</div>
+      </div>
+      <div class="dif-card rev rd1">
+        <div class="dif-ico">💰</div>
+        <div class="dif-title">Redução de Custos</div>
+        <div class="dif-desc">Elimine gastos com cozinheiros, insumos, manutenção e desperdício. Terceirize e pague apenas pelo que sua equipe realmente consume.</div>
+      </div>
+      <div class="dif-card rev rd2">
+        <div class="dif-ico">📋</div>
+        <div class="dif-title">Contratos Flexíveis</div>
+        <div class="dif-desc">Contratos personalizados para almoço, jantar ou ambas as refeições. Adequado à realidade e ao porte de cada empresa, sem burocracia.</div>
+      </div>
+      <div class="dif-card rev rd3">
+        <div class="dif-ico">📍</div>
+        <div class="dif-title">Abrangência Regional</div>
+        <div class="dif-desc">Atendemos Luziânia, fazendas arrendadas e operações rurais da região. Onde sua equipe estiver, a gente chega com qualidade e pontualidade.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PARA QUEM ═══ -->
+<section id="para-quem">
+  <div class="container">
+    <div class="s-head rev">
+      <div class="s-label">Nosso público</div>
+      <h2 class="s-title">Para quem é a MarmiBox?</h2>
+      <p class="s-sub">Nosso serviço é ideal para dois perfis de empresas. Veja se a sua se encaixa.</p>
+    </div>
+    <div class="pq-grid">
+      <div class="pq-card green-card rev rd1">
+        <div class="pq-glow"></div>
+        <div class="pq-content">
+          <div class="pq-ico">🏗️</div>
+          <div class="pq-title">Empresas com Cozinha Própria</div>
+          <div class="pq-desc">Você sabe o quanto custa manter uma cozinha funcionando? Terceirize a alimentação e redirecione esses recursos para o core do seu negócio.</div>
+          <ul class="pq-list">
+            <li>Elimine custos com cozinheiros e auxiliares</li>
+            <li>Sem despesas com insumos e equipamentos</li>
+            <li>Sem preocupação com vigilância sanitária</li>
+            <li>Qualidade garantida sem gestão do dia a dia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pq-card gold-card rev rd2">
+        <div class="pq-glow"></div>
+        <div class="pq-content">
+          <div class="pq-ico">🌾</div>
+          <div class="pq-title">Equipes de Fora do Estado</div>
+          <div class="pq-desc">Sua empresa traz trabalhadores de outros estados para plantios, colheitas ou operações rurais? A alimentação fica com a gente.</div>
+          <ul class="pq-list">
+            <li>Almoço e jantar entregues na fazenda</li>
+            <li>Alimentação no local, sem deslocamento</li>
+            <li>Contratos por safra ou de forma contínua</li>
+            <li>Logística adaptada à sua localização</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ COMO FUNCIONA ═══ -->
+<section id="como-funciona">
+  <div class="container">
+    <div class="s-head center rev">
+      <div class="s-label">Processo simplificado</div>
+      <h2 class="s-title">Como funciona?</h2>
+      <p class="s-sub">Em poucos passos, sua empresa começa a receber refeições de qualidade sem complicação e sem burocracia.</p>
+    </div>
+    <div class="steps-wrap">
+      <div class="steps-line"></div>
+      <div class="steps-grid">
+        <div class="step rev rd1">
+          <div class="step-num"><span class="step-badge">💬</span>1</div>
+          <div class="step-title">Fale Conosco</div>
+          <div class="step-desc">Entre em contato via WhatsApp. Atendemos rapidamente e entendemos o perfil da sua empresa.</div>
+        </div>
+        <div class="step rev rd2">
+          <div class="step-num"><span class="step-badge">📋</span>2</div>
+          <div class="step-title">Diagnóstico</div>
+          <div class="step-desc">Analisamos número de colaboradores, turnos, localização e necessidades específicas da operação.</div>
+        </div>
+        <div class="step rev rd3">
+          <div class="step-num"><span class="step-badge">✍️</span>3</div>
+          <div class="step-title">Contrato Fechado</div>
+          <div class="step-desc">Proposta personalizada, contrato transparente, sem surpresas, adequado ao seu orçamento.</div>
+        </div>
+        <div class="step rev rd4">
+          <div class="step-num"><span class="step-badge">🚚</span>4</div>
+          <div class="step-title">Entrega Diária</div>
+          <div class="step-desc">Produzimos e entregamos todos os dias, no horário certo, com qualidade e temperatura controladas.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVIÇOS ═══ -->
+<section id="servicos">
+  <div class="container">
+    <div class="s-head rev">
+      <div class="s-label">O que oferecemos</div>
+      <h2 class="s-title">Nossos Serviços</h2>
+      <p class="s-sub">Refeições completas para equipes corporativas, com logística própria e compromisso de qualidade em cada entrega.</p>
+    </div>
+    <div class="srv-grid">
+      <div class="srv-card rev rd1">
+        <div class="srv-ico">☀️</div>
+        <div class="srv-title">Almoço Corporativo</div>
+        <div class="srv-desc">Refeições completas e nutritivas para o horário de almoço. Cardápios variados, preparados com qualidade e entregues na hora certa para sua equipe produzir mais.</div>
+        <span class="srv-tag">Segunda a Sábado</span>
+      </div>
+      <div class="srv-card rev rd2">
+        <div class="srv-ico">🌙</div>
+        <div class="srv-title">Jantar Corporativo</div>
+        <div class="srv-desc">Para equipes em turnos noturnos ou que trabalham até tarde. Refeição quentinha e de qualidade entregue diretamente onde sua equipe está, sem complicação.</div>
+        <span class="srv-tag">Inclusive fins de semana</span>
+      </div>
+      <div class="srv-card rev rd3">
+        <div class="srv-ico">🌾</div>
+        <div class="srv-title">Entrega em Fazendas</div>
+        <div class="srv-desc">Atendemos fazendas arrendadas para plantio, colheita e operações agrícolas em Luziânia e região. Frota própria que chega onde os outros não chegam.</div>
+        <span class="srv-tag">Área rural e urbana</span>
+      </div>
+      <div class="srv-card rev rd4">
+        <div class="srv-ico">🏢</div>
+        <div class="srv-title">Entrega na Cidade</div>
+        <div class="srv-desc">Empresas em Luziânia contam com entrega pontual e organizada. MarmiBoxes higienizadas, no prazo e com controle total de temperatura em carros próprios.</div>
+        <span class="srv-tag">Luziânia-GO</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <div class="cta-wa-ico rev">
+        <svg class="cta-ico-svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      </div>
+      <div class="s-label rev">Pronto para começar?</div>
+      <h2 class="s-title rev">Solicite sua proposta<br>agora mesmo</h2>
+      <p class="s-sub rev" style="margin:0 auto">Fale com a gente pelo WhatsApp e receba uma proposta personalizada para a realidade da sua empresa. Sem burocracia, sem complicação.</p>
+      <div class="cta-checks rev">
+        <div class="cta-check"><span>✅</span> Atendimento rápido</div>
+        <div class="cta-check"><span>✅</span> Proposta personalizada</div>
+        <div class="cta-check"><span>✅</span> Sem compromisso</div>
+      </div>
+      <a href="https://wa.me/556136201072?text=Olá!%20Gostaria%20de%20solicitar%20uma%20proposta%20para%20alimentação%20corporativa%20da%20minha%20empresa%20em%20Luziânia."
+         target="_blank" rel="noopener" class="btn-wa-big rev">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Falar no WhatsApp Agora
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="ft-inner">
+    <div class="ft-grid">
+      <div>
+        <a href="#hero" class="ft-logo logo">
+          <div class="logo-box">🍱</div>
+          Marmi<em>Box</em>
+        </a>
+        <p class="ft-desc">Alimentação corporativa de qualidade em Luziânia-GO e região. Do preparo à entrega, cuidamos de tudo para que sua empresa foque no que importa.</p>
+      </div>
+      <div>
+        <div class="ft-heading">Links Rápidos</div>
+        <ul class="ft-links">
+          <li><a href="#diferenciais">Nossos Diferenciais</a></li>
+          <li><a href="#para-quem">Para Quem É</a></li>
+          <li><a href="#como-funciona">Como Funciona</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#cta">Solicitar Proposta</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-heading">Contato</div>
+        <div class="ft-contact-row"><span class="ft-ci">💬</span><span>(61) 3620-1072<br>WhatsApp Business</span></div>
+        <div class="ft-contact-row"><span class="ft-ci">📍</span><span>Luziânia – GO<br>e região</span></div>
+        <div class="ft-contact-row"><span class="ft-ci">🕐</span><span>Seg a Sáb<br>Almoço &amp; Jantar</span></div>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2025 MarmiBox. Todos os direitos reservados.</span>
+      <span>Alimentação Corporativa · Luziânia-GO</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ FLOATING WHATSAPP ═══ -->
+<div class="float-wa" id="floatWA">
+  <div class="float-tip" id="floatTip">💬 Solicite uma proposta agora!</div>
+  <a href="https://wa.me/556136201072?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20serviço%20de%20alimentação%20corporativa."
+     target="_blank" rel="noopener" class="float-btn" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+
+<script>
+  // Header scroll
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 50);
+  }, { passive: true });
+
+  // Mobile menu
+  const hamburger = document.getElementById('hamburger');
+  const mobMenu   = document.getElementById('mobMenu');
+  const mobClose  = document.getElementById('mobClose');
+  hamburger.addEventListener('click', () => mobMenu.classList.add('open'));
+  mobClose.addEventListener('click',  () => mobMenu.classList.remove('open'));
+  function closeMob() { mobMenu.classList.remove('open'); }
+
+  // Reveal on scroll
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('vis'); });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.rev').forEach(el => obs.observe(el));
+
+  // Float tooltip auto-hide
+  const tip = document.getElementById('floatTip');
+  setTimeout(() => {
+    tip.style.transition = 'opacity .5s';
+    tip.style.opacity = '0';
+    setTimeout(() => tip.remove(), 600);
+  }, 5000);
+</script>
+</body>
+</html>
